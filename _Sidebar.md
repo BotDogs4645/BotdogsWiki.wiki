@@ -18,8 +18,8 @@
 - [ ] [**Types of Sensors**]
 
 ## Swerve
-- [ ] [**x**]
-- [ ] [**x**]
+- [ ] [**Overview**][overview]
+- [ ] [**Maintenance Procedures**]
 
 [home]: https://github.com/BotDogs4645/BotdogsWiki/wiki
 [Gstart]: https://github.com/BotDogs4645/BotdogsWiki/wiki/Starting-out
@@ -30,6 +30,8 @@
 [bffs]: https://github.com/BotDogs4645/BotdogsWiki/wiki/Tools
 [drivet]: https://github.com/BotDogs4645/BotdogsWiki/wiki/DriveTrain-Subsystem
 [pidtuner]: https://github.com/Aidan747/FRC-Offseason-2022/wiki/PIDTuner
+[overview]: https://github.com/BotDogs4645/BotdogsWiki/wiki/Swerve-Overview
+[maintenance]: https://github.com/BotDogs4645/BotdogsWiki/wiki/Maintenance-Procedures
 [wirePrin]: x
 [frcsys]: frcsys
 [senstype]: x
