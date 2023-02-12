@@ -20,17 +20,17 @@
 - [ ] [**Types of Sensors**]
 
 
-[home]: https://github.com/Aidan747/FRC-Offseason-2022/wiki
-[Gstart]: https://github.com/Aidan747/FRC-Offseason-2022/wiki/Starting-out
-[GConv]: https://github.com/Aidan747/FRC-Offseason-2022/wiki/GitHub
-[CConv]: https://github.com/Aidan747/FRC-Offseason-2022/wiki/Coding-Conventions
-[bdown]: https://github.com/Aidan747/FRC-Offseason-2022/wiki/Code-Breakdown
-[dvcupd]: https://github.com/Aidan747/FRC-Offseason-2022/wiki/Updating-devices
-[bffs]: https://github.com/Aidan747/FRC-Offseason-2022/wiki/Tools
-[cams]: https://github.com/Aidan747/FRC-Offseason-2022/wiki/CameraNetworkTables
-[pidtuner]: https://github.com/Aidan747/FRC-Offseason-2022/wiki/PIDTuner
-[jetio]: https://github.com/Aidan747/FRC-Offseason-2022/wiki/Jetson-IO
-[drivet]: https://github.com/Aidan747/FRC-Offseason-2022/wiki/DriveTrain-Subsystem
+[home]: https://github.com/BotDogs4645/BotdogsWiki/wiki
+[Gstart]: https://github.com/BotDogs4645/BotdogsWiki/wiki/Starting-out
+[GConv]: https://github.com/BotDogs4645/BotdogsWiki/wiki/GitHub
+[CConv]: https://github.com/BotDogs4645/BotdogsWiki/wiki/Coding-Conventions
+[bdown]: https://github.com/BotDogs4645/BotdogsWiki/wiki/Code-Breakdown
+[dvcupd]: https://github.com/BotDogs4645/BotdogsWiki/wiki/Updating-devices
+[bffs]: https://github.com/BotDogs4645/BotdogsWiki/wiki/Tools
+[cams]: https://github.com/BotDogs4645/BotdogsWiki/wiki/CameraNetworkTables
+[pidtuner]: https://github.com/BotDogs4645/BotdogsWiki/wiki/PIDTuner
+[jetio]: https://github.com/BotDogs4645/BotdogsWiki/wiki/Jetson-IO
+[drivet]: https://github.com/BotDogs4645/BotdogsWiki/wiki/DriveTrain-Subsystem
 [wirePrin]: x
 [frcsys]: frcsys
 [senstype]: x
