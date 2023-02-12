@@ -1,4 +1,3 @@
-## Swerve Overview
 #### What is it?
 Swerve Drive is a ``holonomic`` drivetrain type in which all drive wheels are independently driven and steered. It allows the robot to move in any direction and independently translate its chassis orientation.
 ___
