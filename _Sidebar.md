@@ -18,7 +18,7 @@
 - [ ] [**Types of Sensors**]
 
 ## Swerve
-- [ ] [**Overview**][overview]
+- [x] [**Overview**][overview]
 - [ ] [**Maintenance Procedures**][maintenance]
 
 [home]: https://github.com/BotDogs4645/BotdogsWiki/wiki
