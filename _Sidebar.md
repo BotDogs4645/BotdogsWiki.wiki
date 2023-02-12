@@ -10,8 +10,6 @@
 - [x] [**GitHub**][GConv]    
 
 ## Programming Advanced
-- [ ] [**CameraNetworkTables**][cams]
-- [ ] [**Jetson I/O**][jetio]
 - [x] [**PIDTuner**][pidtuner]
 
 ## Electronics
@@ -27,9 +25,6 @@
 [bdown]: https://github.com/BotDogs4645/BotdogsWiki/wiki/Code-Breakdown
 [dvcupd]: https://github.com/BotDogs4645/BotdogsWiki/wiki/Updating-devices
 [bffs]: https://github.com/BotDogs4645/BotdogsWiki/wiki/Tools
-[cams]: https://github.com/BotDogs4645/BotdogsWiki/wiki/CameraNetworkTables
-[pidtuner]: https://github.com/BotDogs4645/BotdogsWiki/wiki/PIDTuner
-[jetio]: https://github.com/BotDogs4645/BotdogsWiki/wiki/Jetson-IO
 [drivet]: https://github.com/BotDogs4645/BotdogsWiki/wiki/DriveTrain-Subsystem
 [wirePrin]: x
 [frcsys]: frcsys
