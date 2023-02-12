@@ -26,6 +26,7 @@
 [dvcupd]: https://github.com/BotDogs4645/BotdogsWiki/wiki/Updating-devices
 [bffs]: https://github.com/BotDogs4645/BotdogsWiki/wiki/Tools
 [drivet]: https://github.com/BotDogs4645/BotdogsWiki/wiki/DriveTrain-Subsystem
+[pidtuner]: https://github.com/Aidan747/FRC-Offseason-2022/wiki/PIDTuner
 [wirePrin]: x
 [frcsys]: frcsys
 [senstype]: x
