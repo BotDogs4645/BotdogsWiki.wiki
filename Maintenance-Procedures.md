@@ -45,7 +45,7 @@ For quick replacement repairs, the repair crew should have:
 These are used for both taking off and putting back on.
 
 Procedure for quick replacement is as follows:
-<img align="right" width="400" height="400" src="https://user-images.githubusercontent.com/93739747/218777660-156c22fd-a21e-45bb-b4c4-aa2a33b5a7fe.png">
+<img align="right" width="400" height="400" src="https://user-images.githubusercontent.com/93739747/218868402-e3e4f324-622c-4424-92ea-dd90c86b26a3.png">
 
 1. Put the robot on the Robot cart.
 2. Disconnect all CAN wires to the broken module. There should be two CAN connectors with Ferrule connections. There should also be four powerpole crimped conncetions between the two motors of the module and the PDH.
@@ -56,7 +56,7 @@ Procedure for quick replacement is as follows:
 5. Retrieve the new module. It should have been prepared beforehand for quick installation.
 6. Place the module in the old one's place and then fasten the module with 3/8 bolts. New bolts should be installed every time a module is replaced if any signs of damage are found in the fastening system.
     * The placement of the modules is shown to the right.
-7. The screws should be installed in every other hole, equating to four total per module.
+7. The screws should be installed in the colored holes. Red and blue only signify whether it is facing electronics or not.
 8. Reconnect all CAN wires and powerpole crimps to return power to the motors.
 9. Notify programming.
 10. Programming Instructions
@@ -77,5 +77,5 @@ Procedure for falcon replacement is as follows:
 2. Take the to-be-repaired module in one hand, non-dominant and remove the ***module bolts*** which holds the ***motor plate*** against the module gears.
 3. The ***module body*** can be put to the side, as nothing will be done to it until reassembly.
 4. Take the ***motor plate***, and Impact Driver.
-4. Find the screw that holds the Falcon to be replaced in to the ***motor plate***. This screw is loctited to avoid it from coming loose during extensive use. The *breakaway torque* for Loctite 243, which is the loctite on these screws, is in the range of 20 to 25 Nm. The Impact Driver on speed one (MAKE SURE IT IS SPEED ONE) has a max torque of 27 Nm @ 1000 RPM. If it does not break, increase to speed two. 
+4. Find the screw that holds the Falcon to be replaced in to the ***motor plate***. This screw is loctited to avoid it from coming loose during extensive use. The *breakaway torque* for Loctite 243, which is the loctite on these screws, is in the range of 20 to 25 Nm. The Impact Driver on speed two can make a max torque of 170 Nm @ 1000 RPM. It will definitely break at speed two.
 > Be careful of the driver when it is at speed two, because the torque increases from 27 Nm @ 1000 RPM all the way up to 170 Nm @ 2800 RPM.
