@@ -77,5 +77,5 @@ Procedure for falcon replacement is as follows:
 2. Take the to-be-repaired module in one hand, non-dominant and remove the ***module bolts*** which holds the ***motor plate*** against the module gears.
 3. The ***module body*** can be put to the side, as nothing will be done to it until reassembly.
 4. Take the ***motor plate***, and Impact Driver.
-4. Find the screw that holds the Falcon to be replaced in to the ***motor plate***. This screw is loctited to avoid it from coming loose during extensive use. The *breakaway torque* for Loctite 243, which is the loctite on these screws, is in the range of 20 to 25 Nm. The Impact Driver on speed two can make a max torque of 170 Nm @ 1000 RPM. It will definitely break at speed two.
+5. Find the screw that holds the Falcon to be replaced in to the ***motor plate***. This screw is loctited to avoid it from coming loose during extensive use. The *breakaway torque* for Loctite 243, which is the loctite on these screws, is in the range of 20 to 25 Nm. The Impact Driver on speed two can make a max torque of 170 Nm @ 1000 RPM. It will definitely break at speed two.
 > Be careful of the driver when it is at speed two, because the torque increases from 27 Nm @ 1000 RPM all the way up to 170 Nm @ 2800 RPM.
